@@ -1,0 +1,7 @@
+.kube/
+kubeconfig*
+*.pem
+*.key
+.env*
+*secret*
+*.log
